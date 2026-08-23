@@ -59,7 +59,7 @@ GeolocationApp/
 └── Resources/
     ├── Assets.xcassets                # Icônes et ressources graphiques
     └── Info.plist                     # Descriptions d'utilisation de la géolocalisation
-
+```
 
 ## 🔑 Permissions Requises (Info.plist)
 
