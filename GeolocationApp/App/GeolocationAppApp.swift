@@ -11,7 +11,7 @@ import SwiftUI
 struct GeolocationAppApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            HomeScreenView()
         }
     }
 }
