@@ -76,7 +76,7 @@ Pour fonctionner correctement, l'application requiert les clés d'autorisation G
 ### a. Cloner le dépôt :
 
 ```bash
-git clone [https://github.com/votre-compte/GeolocationApp.git](https://github.com/votre-compte/GeolocationApp.git)
+git clone [https://github.com/Techni-Dan/GeolocationApp.git](https://github.com/Techni-Dan/GeolocationApp.git)
 cd GeolocationApp
 ```
 
